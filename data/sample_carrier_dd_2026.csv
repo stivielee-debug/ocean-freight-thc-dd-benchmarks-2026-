@@ -1,0 +1,28 @@
+carrier,market,direction,free_days,free_days_basis,tier_counting_basis,tier_from_day,tier_to_day,rate_20ft_per_day,rate_40ft_per_day,currency,effective_date,note
+Maersk,Korea,import,10,calendar,days_from_discharge,11,15,15000,30000,KRW,2024-07-15,Maersk Korea D&D tariff (combined demurrage & detention); valid from PCD 2024-07-15
+Maersk,Korea,import,10,calendar,days_from_discharge,16,20,30000,50000,KRW,2024-07-15,Maersk Korea D&D tariff (combined demurrage & detention); valid from PCD 2024-07-15
+Maersk,Korea,import,10,calendar,days_from_discharge,21,,50000,90000,KRW,2024-07-15,Maersk Korea D&D tariff (combined demurrage & detention); valid from PCD 2024-07-15
+Hapag-Lloyd,Korea,import,10,calendar,days_from_discharge,11,15,15000,30000,KRW,2025-01-01,Hapag-Lloyd Korea D&D tariff; effective 2025-01-01 (export table of 2026-07-01 identical)
+Hapag-Lloyd,Korea,import,10,calendar,days_from_discharge,16,20,30000,50000,KRW,2025-01-01,Hapag-Lloyd Korea D&D tariff; effective 2025-01-01 (export table of 2026-07-01 identical)
+Hapag-Lloyd,Korea,import,10,calendar,days_from_discharge,21,,50000,90000,KRW,2025-01-01,Hapag-Lloyd Korea D&D tariff; effective 2025-01-01 (export table of 2026-07-01 identical)
+OOCL,Korea,import,12,calendar,days_from_discharge,13,19,15000,30000,KRW,2026-08-01,OOCL Korea D&D & terminal storage; new tariff from 2026-08-01 (as printed by the carrier)
+OOCL,Korea,import,12,calendar,days_from_discharge,20,26,30000,50000,KRW,2026-08-01,OOCL Korea D&D & terminal storage; new tariff from 2026-08-01 (as printed by the carrier)
+OOCL,Korea,import,12,calendar,days_from_discharge,27,,45000,85000,KRW,2026-08-01,OOCL Korea D&D & terminal storage; new tariff from 2026-08-01 (as printed by the carrier)
+COSCO Shipping Lines,Korea,import,12,calendar,days_from_discharge,13,19,15000,30000,KRW,2026-03-01,COSCO Korea D&D notice (2026-03-01); effective 2026-03-01 (all Korean ports)
+COSCO Shipping Lines,Korea,import,12,calendar,days_from_discharge,20,26,30000,50000,KRW,2026-03-01,COSCO Korea D&D notice (2026-03-01); effective 2026-03-01 (all Korean ports)
+COSCO Shipping Lines,Korea,import,12,calendar,days_from_discharge,27,,40000,60000,KRW,2026-03-01,COSCO Korea D&D notice (2026-03-01); effective 2026-03-01 (all Korean ports)
+Maersk,Korea,export,14,calendar,days_from_discharge,15,21,15000,30000,KRW,2024-07-15,Maersk Korea D&D tariff (combined demurrage & detention); valid from PCD 2024-07-15
+Maersk,Korea,export,14,calendar,days_from_discharge,22,,30000,50000,KRW,2024-07-15,Maersk Korea D&D tariff (combined demurrage & detention); valid from PCD 2024-07-15
+Hapag-Lloyd,Korea,export,14,calendar,days_from_discharge,15,21,15000,30000,KRW,2025-01-01,Hapag-Lloyd Korea D&D tariff; effective 2025-01-01 (export table of 2026-07-01 identical)
+Hapag-Lloyd,Korea,export,14,calendar,days_from_discharge,22,,30000,50000,KRW,2025-01-01,Hapag-Lloyd Korea D&D tariff; effective 2025-01-01 (export table of 2026-07-01 identical)
+OOCL,Korea,export,14,calendar,days_from_discharge,15,19,15000,30000,KRW,2026-08-01,OOCL Korea D&D & terminal storage; new tariff from 2026-08-01 (as printed by the carrier)
+OOCL,Korea,export,14,calendar,days_from_discharge,20,,30000,50000,KRW,2026-08-01,OOCL Korea D&D & terminal storage; new tariff from 2026-08-01 (as printed by the carrier)
+COSCO Shipping Lines,Korea,export,14,calendar,days_from_discharge,15,21,15000,30000,KRW,2026-03-01,COSCO Korea D&D notice (2026-03-01); effective 2026-03-01 (all Korean ports)
+COSCO Shipping Lines,Korea,export,14,calendar,days_from_discharge,22,,30000,50000,KRW,2026-03-01,COSCO Korea D&D notice (2026-03-01); effective 2026-03-01 (all Korean ports)
+ONE,Japan,import,6,working,days_over_free_time,1,4,5500,8200,JPY,2026-04-01,"ONE Japan notice of 2 March 2026 (from 1 April 2026); dry, reefer-as-dry and tank; 40ft rate applies to 40ft / 45ft"
+ONE,Japan,import,6,working,days_over_free_time,5,9,13100,19800,JPY,2026-04-01,"ONE Japan notice of 2 March 2026 (from 1 April 2026); dry, reefer-as-dry and tank; 40ft rate applies to 40ft / 45ft"
+ONE,Japan,import,6,working,days_over_free_time,10,14,21900,32900,JPY,2026-04-01,"ONE Japan notice of 2 March 2026 (from 1 April 2026); dry, reefer-as-dry and tank; 40ft rate applies to 40ft / 45ft"
+ONE,Japan,import,6,working,days_over_free_time,15,,33000,49300,JPY,2026-04-01,"ONE Japan notice of 2 March 2026 (from 1 April 2026); dry, reefer-as-dry and tank; 40ft rate applies to 40ft / 45ft"
+Maersk,United States,import,4,working,days_from_discharge,5,8,300,300,USD,2026-06-20,"Maersk US import demurrage tariff, effective 2026-06-20; working-day basis; same rate for 20ft and 40ft"
+Maersk,United States,import,4,working,days_from_discharge,9,13,345,345,USD,2026-06-20,"Maersk US import demurrage tariff, effective 2026-06-20; working-day basis; same rate for 20ft and 40ft"
+Maersk,United States,import,4,working,days_from_discharge,14,,395,395,USD,2026-06-20,"Maersk US import demurrage tariff, effective 2026-06-20; working-day basis; same rate for 20ft and 40ft"

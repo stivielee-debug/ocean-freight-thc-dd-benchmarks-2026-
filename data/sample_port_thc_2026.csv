@@ -1,0 +1,11 @@
+port,country,port_code,thc_20ft,thc_40ft,currency,effective_date,note,source
+Busan,South Korea,KRPUS,150000,240000,KRW,2026-07-01,,Hapag-Lloyd Asia THC (Dec 2026); Maersk THC Korea (2026-10-01)
+Incheon,South Korea,KRINC,150000,240000,KRW,2026-07-01,,Hapag-Lloyd Asia THC (Dec 2026)
+Shanghai,China,CNSHA,672,890,CNY,2024-01-15,Level printed in the December 2026 tariff; effective date is when the carrier put it in force,Hapag-Lloyd Asia THC (Dec 2026)
+Ningbo-Zhoushan,China,CNNGB,673,893,CNY,2024-01-15,Level printed in the December 2026 tariff; effective date is when the carrier put it in force,Hapag-Lloyd Asia THC (Dec 2026)
+Shenzhen (Yantian),China,CNYTN,888,1657,CNY,2026-10-01,,Hapag-Lloyd Asia THC (Dec 2026)
+Hong Kong,Hong Kong,HKHKG,2140,2855,HKD,2026-07-01,,Hapag-Lloyd Asia THC (Dec 2026)
+Singapore,Singapore,SGSIN,300,400,SGD,2026-07-01,,Hapag-Lloyd Asia THC (Dec 2026); CMA CGM Singapore (2026-01-01)
+Tokyo,Japan,JPTYO,35000,52000,JPY,2026-04-01,,Hapag-Lloyd Asia THC (Dec 2026)
+Los Angeles / Long Beach,United States,USLAX / USLGB,500,650,USD,2026-10-01,,Hapag-Lloyd N. America THC (2026-10-01); PierPass TMF (LA/LB); Maersk US/Canada import terminal fees (2026-07-01)
+Rotterdam,Netherlands,NLRTM,285,285,EUR,2026-10-01,Charged per container for any container size,Maersk Netherlands THC (2026-10-01)
